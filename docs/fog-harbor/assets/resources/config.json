@@ -1,0 +1,576 @@
+{
+    "importBase": "import",
+    "nativeBase": "native",
+    "name": "resources",
+    "deps": [],
+    "uuids": [
+        "0789f812-5a15-4ffb-a26a-abcd879959a4",
+        "0789f812-5a15-4ffb-a26a-abcd879959a4@6c48a",
+        "0789f812-5a15-4ffb-a26a-abcd879959a4@f9941",
+        "07d867c78",
+        "1ee119ae-e69f-4753-8ceb-55d3492c3071",
+        "1ee119ae-e69f-4753-8ceb-55d3492c3071@6c48a",
+        "1ee119ae-e69f-4753-8ceb-55d3492c3071@f9941",
+        "20046d52-32a5-43c8-bcc0-994afc403217",
+        "20046d52-32a5-43c8-bcc0-994afc403217@6c48a",
+        "20046d52-32a5-43c8-bcc0-994afc403217@f9941",
+        "268bcbb4-ea87-4841-94dd-cea79bf1f521",
+        "268bcbb4-ea87-4841-94dd-cea79bf1f521@6c48a",
+        "268bcbb4-ea87-4841-94dd-cea79bf1f521@f9941",
+        "277915d4-3d81-4103-b429-95b348b0fcdd",
+        "277915d4-3d81-4103-b429-95b348b0fcdd@6c48a",
+        "277915d4-3d81-4103-b429-95b348b0fcdd@f9941",
+        "2b9e4374-4d4c-41de-b302-eb3b69a1a254",
+        "2b9e4374-4d4c-41de-b302-eb3b69a1a254@6c48a",
+        "2b9e4374-4d4c-41de-b302-eb3b69a1a254@f9941",
+        "2e5531d0-39b9-4834-b675-ed3e6ea48997",
+        "2e5531d0-39b9-4834-b675-ed3e6ea48997@6c48a",
+        "2e5531d0-39b9-4834-b675-ed3e6ea48997@f9941",
+        "3480879f-c940-4ccf-9d27-0a81930b91f0",
+        "3480879f-c940-4ccf-9d27-0a81930b91f0@6c48a",
+        "3480879f-c940-4ccf-9d27-0a81930b91f0@f9941",
+        "4250d324-6533-45fe-9c9f-b80eb03e1f66",
+        "4250d324-6533-45fe-9c9f-b80eb03e1f66@6c48a",
+        "4250d324-6533-45fe-9c9f-b80eb03e1f66@f9941",
+        "495e62de-ccc8-42b6-ad0c-069206fb6020",
+        "495e62de-ccc8-42b6-ad0c-069206fb6020@6c48a",
+        "495e62de-ccc8-42b6-ad0c-069206fb6020@f9941",
+        "5cc2e0fc-75ad-47b0-8fd9-18751fabbf2c",
+        "5cc2e0fc-75ad-47b0-8fd9-18751fabbf2c@6c48a",
+        "5cc2e0fc-75ad-47b0-8fd9-18751fabbf2c@f9941",
+        "65bd1009-d8e1-467f-8386-e51d593525c7",
+        "65bd1009-d8e1-467f-8386-e51d593525c7@6c48a",
+        "65bd1009-d8e1-467f-8386-e51d593525c7@f9941",
+        "6dee14ae-a1ff-4528-914f-882fcbe408b6",
+        "6dee14ae-a1ff-4528-914f-882fcbe408b6@6c48a",
+        "6dee14ae-a1ff-4528-914f-882fcbe408b6@f9941",
+        "72849e7f-c16c-4bae-bf19-30465bde9636",
+        "72849e7f-c16c-4bae-bf19-30465bde9636@6c48a",
+        "72849e7f-c16c-4bae-bf19-30465bde9636@f9941",
+        "77a6f54c-58ec-4632-be00-88ae649c15a3",
+        "77a6f54c-58ec-4632-be00-88ae649c15a3@6c48a",
+        "77a6f54c-58ec-4632-be00-88ae649c15a3@f9941",
+        "91c8ecf0-90ce-4a19-9bed-d6b71bfc5e60",
+        "91c8ecf0-90ce-4a19-9bed-d6b71bfc5e60@6c48a",
+        "91c8ecf0-90ce-4a19-9bed-d6b71bfc5e60@f9941",
+        "995b50da-6829-4562-a515-d91fd7ddb385",
+        "995b50da-6829-4562-a515-d91fd7ddb385@6c48a",
+        "995b50da-6829-4562-a515-d91fd7ddb385@f9941",
+        "9fbfd413-cfef-4cbb-9a20-0cd9c29b2e35",
+        "9fbfd413-cfef-4cbb-9a20-0cd9c29b2e35@6c48a",
+        "9fbfd413-cfef-4cbb-9a20-0cd9c29b2e35@f9941",
+        "a0d2efe6-8973-4021-a831-3fb232d7cfd9",
+        "a0d2efe6-8973-4021-a831-3fb232d7cfd9@6c48a",
+        "a0d2efe6-8973-4021-a831-3fb232d7cfd9@f9941",
+        "ad2e0160-d26a-4d2d-ada3-882a0789b8d6",
+        "ad2e0160-d26a-4d2d-ada3-882a0789b8d6@6c48a",
+        "ad2e0160-d26a-4d2d-ada3-882a0789b8d6@f9941",
+        "bd77cc89-7b45-4369-99a2-138df9a04a54",
+        "bd77cc89-7b45-4369-99a2-138df9a04a54@6c48a",
+        "bd77cc89-7b45-4369-99a2-138df9a04a54@f9941",
+        "c0d8afe3-87ce-4fd1-936c-b73534744d37",
+        "c0d8afe3-87ce-4fd1-936c-b73534744d37@6c48a",
+        "c0d8afe3-87ce-4fd1-936c-b73534744d37@f9941",
+        "d293084b-54c6-483a-b185-4c3a10b2d0c6",
+        "d293084b-54c6-483a-b185-4c3a10b2d0c6@6c48a",
+        "d293084b-54c6-483a-b185-4c3a10b2d0c6@f9941",
+        "e1c50a6d-9d69-4a0f-90c9-b77ab4315205",
+        "e1c50a6d-9d69-4a0f-90c9-b77ab4315205@6c48a",
+        "e1c50a6d-9d69-4a0f-90c9-b77ab4315205@f9941",
+        "e5adfc12-3d3e-4af3-8efe-2914da1ebe7a",
+        "e5adfc12-3d3e-4af3-8efe-2914da1ebe7a@6c48a",
+        "e5adfc12-3d3e-4af3-8efe-2914da1ebe7a@f9941",
+        "f2d24324-e9f6-47e2-b86d-edbb64998387",
+        "f2d24324-e9f6-47e2-b86d-edbb64998387@6c48a",
+        "f2d24324-e9f6-47e2-b86d-edbb64998387@f9941",
+        "f35d1d2a-3867-47a1-8124-29ef61c3dfa5",
+        "f35d1d2a-3867-47a1-8124-29ef61c3dfa5@6c48a",
+        "f35d1d2a-3867-47a1-8124-29ef61c3dfa5@f9941",
+        "fb9151ca-767b-4432-a546-e62a1802a2f4",
+        "fb9151ca-767b-4432-a546-e62a1802a2f4@6c48a",
+        "fb9151ca-767b-4432-a546-e62a1802a2f4@f9941",
+        "fbe6be63-bb79-4975-9e68-2253595fae33",
+        "fbe6be63-bb79-4975-9e68-2253595fae33@6c48a",
+        "fbe6be63-bb79-4975-9e68-2253595fae33@f9941"
+    ],
+    "paths": {
+        "2e5531d0-39b9-4834-b675-ed3e6ea48997": [
+            "illustrations/ache-walk",
+            "cc.ImageAsset",
+            1
+        ],
+        "2e5531d0-39b9-4834-b675-ed3e6ea48997@6c48a": [
+            "illustrations/ache-walk/texture",
+            "cc.Texture2D",
+            1
+        ],
+        "2e5531d0-39b9-4834-b675-ed3e6ea48997@f9941": [
+            "illustrations/ache-walk/spriteFrame",
+            "cc.SpriteFrame",
+            1
+        ],
+        "20046d52-32a5-43c8-bcc0-994afc403217": [
+            "illustrations/boat-heading",
+            "cc.ImageAsset",
+            1
+        ],
+        "20046d52-32a5-43c8-bcc0-994afc403217@6c48a": [
+            "illustrations/boat-heading/texture",
+            "cc.Texture2D",
+            1
+        ],
+        "20046d52-32a5-43c8-bcc0-994afc403217@f9941": [
+            "illustrations/boat-heading/spriteFrame",
+            "cc.SpriteFrame",
+            1
+        ],
+        "91c8ecf0-90ce-4a19-9bed-d6b71bfc5e60": [
+            "illustrations/cave-lamp",
+            "cc.ImageAsset",
+            1
+        ],
+        "91c8ecf0-90ce-4a19-9bed-d6b71bfc5e60@6c48a": [
+            "illustrations/cave-lamp/texture",
+            "cc.Texture2D",
+            1
+        ],
+        "91c8ecf0-90ce-4a19-9bed-d6b71bfc5e60@f9941": [
+            "illustrations/cave-lamp/spriteFrame",
+            "cc.SpriteFrame",
+            1
+        ],
+        "77a6f54c-58ec-4632-be00-88ae649c15a3": [
+            "illustrations/court-relics",
+            "cc.ImageAsset",
+            1
+        ],
+        "77a6f54c-58ec-4632-be00-88ae649c15a3@6c48a": [
+            "illustrations/court-relics/texture",
+            "cc.Texture2D",
+            1
+        ],
+        "77a6f54c-58ec-4632-be00-88ae649c15a3@f9941": [
+            "illustrations/court-relics/spriteFrame",
+            "cc.SpriteFrame",
+            1
+        ],
+        "65bd1009-d8e1-467f-8386-e51d593525c7": [
+            "illustrations/furnishings",
+            "cc.ImageAsset",
+            1
+        ],
+        "65bd1009-d8e1-467f-8386-e51d593525c7@6c48a": [
+            "illustrations/furnishings/texture",
+            "cc.Texture2D",
+            1
+        ],
+        "65bd1009-d8e1-467f-8386-e51d593525c7@f9941": [
+            "illustrations/furnishings/spriteFrame",
+            "cc.SpriteFrame",
+            1
+        ],
+        "4250d324-6533-45fe-9c9f-b80eb03e1f66": [
+            "illustrations/interior-surfaces",
+            "cc.ImageAsset",
+            1
+        ],
+        "4250d324-6533-45fe-9c9f-b80eb03e1f66@6c48a": [
+            "illustrations/interior-surfaces/texture",
+            "cc.Texture2D",
+            1
+        ],
+        "4250d324-6533-45fe-9c9f-b80eb03e1f66@f9941": [
+            "illustrations/interior-surfaces/spriteFrame",
+            "cc.SpriteFrame",
+            1
+        ],
+        "995b50da-6829-4562-a515-d91fd7ddb385": [
+            "illustrations/local-shops-painted",
+            "cc.ImageAsset",
+            1
+        ],
+        "995b50da-6829-4562-a515-d91fd7ddb385@6c48a": [
+            "illustrations/local-shops-painted/texture",
+            "cc.Texture2D",
+            1
+        ],
+        "995b50da-6829-4562-a515-d91fd7ddb385@f9941": [
+            "illustrations/local-shops-painted/spriteFrame",
+            "cc.SpriteFrame",
+            1
+        ],
+        "495e62de-ccc8-42b6-ad0c-069206fb6020": [
+            "illustrations/manor-architecture",
+            "cc.ImageAsset",
+            1
+        ],
+        "495e62de-ccc8-42b6-ad0c-069206fb6020@6c48a": [
+            "illustrations/manor-architecture/texture",
+            "cc.Texture2D",
+            1
+        ],
+        "495e62de-ccc8-42b6-ad0c-069206fb6020@f9941": [
+            "illustrations/manor-architecture/spriteFrame",
+            "cc.SpriteFrame",
+            1
+        ],
+        "fbe6be63-bb79-4975-9e68-2253595fae33": [
+            "illustrations/npc-occupations",
+            "cc.ImageAsset",
+            1
+        ],
+        "fbe6be63-bb79-4975-9e68-2253595fae33@6c48a": [
+            "illustrations/npc-occupations/texture",
+            "cc.Texture2D",
+            1
+        ],
+        "fbe6be63-bb79-4975-9e68-2253595fae33@f9941": [
+            "illustrations/npc-occupations/spriteFrame",
+            "cc.SpriteFrame",
+            1
+        ],
+        "72849e7f-c16c-4bae-bf19-30465bde9636": [
+            "illustrations/party-idle",
+            "cc.ImageAsset",
+            1
+        ],
+        "72849e7f-c16c-4bae-bf19-30465bde9636@6c48a": [
+            "illustrations/party-idle/texture",
+            "cc.Texture2D",
+            1
+        ],
+        "72849e7f-c16c-4bae-bf19-30465bde9636@f9941": [
+            "illustrations/party-idle/spriteFrame",
+            "cc.SpriteFrame",
+            1
+        ],
+        "e1c50a6d-9d69-4a0f-90c9-b77ab4315205": [
+            "illustrations/portraits",
+            "cc.ImageAsset",
+            1
+        ],
+        "e1c50a6d-9d69-4a0f-90c9-b77ab4315205@6c48a": [
+            "illustrations/portraits/texture",
+            "cc.Texture2D",
+            1
+        ],
+        "e1c50a6d-9d69-4a0f-90c9-b77ab4315205@f9941": [
+            "illustrations/portraits/spriteFrame",
+            "cc.SpriteFrame",
+            1
+        ],
+        "d293084b-54c6-483a-b185-4c3a10b2d0c6": [
+            "illustrations/regional-landmarks",
+            "cc.ImageAsset",
+            1
+        ],
+        "d293084b-54c6-483a-b185-4c3a10b2d0c6@6c48a": [
+            "illustrations/regional-landmarks/texture",
+            "cc.Texture2D",
+            1
+        ],
+        "d293084b-54c6-483a-b185-4c3a10b2d0c6@f9941": [
+            "illustrations/regional-landmarks/spriteFrame",
+            "cc.SpriteFrame",
+            1
+        ],
+        "ad2e0160-d26a-4d2d-ada3-882a0789b8d6": [
+            "illustrations/residents",
+            "cc.ImageAsset",
+            1
+        ],
+        "ad2e0160-d26a-4d2d-ada3-882a0789b8d6@6c48a": [
+            "illustrations/residents/texture",
+            "cc.Texture2D",
+            1
+        ],
+        "ad2e0160-d26a-4d2d-ada3-882a0789b8d6@f9941": [
+            "illustrations/residents/spriteFrame",
+            "cc.SpriteFrame",
+            1
+        ],
+        "268bcbb4-ea87-4841-94dd-cea79bf1f521": [
+            "illustrations/room-fixtures",
+            "cc.ImageAsset",
+            1
+        ],
+        "268bcbb4-ea87-4841-94dd-cea79bf1f521@6c48a": [
+            "illustrations/room-fixtures/texture",
+            "cc.Texture2D",
+            1
+        ],
+        "268bcbb4-ea87-4841-94dd-cea79bf1f521@f9941": [
+            "illustrations/room-fixtures/spriteFrame",
+            "cc.SpriteFrame",
+            1
+        ],
+        "6dee14ae-a1ff-4528-914f-882fcbe408b6": [
+            "illustrations/scenery",
+            "cc.ImageAsset",
+            1
+        ],
+        "6dee14ae-a1ff-4528-914f-882fcbe408b6@6c48a": [
+            "illustrations/scenery/texture",
+            "cc.Texture2D",
+            1
+        ],
+        "6dee14ae-a1ff-4528-914f-882fcbe408b6@f9941": [
+            "illustrations/scenery/spriteFrame",
+            "cc.SpriteFrame",
+            1
+        ],
+        "5cc2e0fc-75ad-47b0-8fd9-18751fabbf2c": [
+            "illustrations/sea-reefs",
+            "cc.ImageAsset",
+            1
+        ],
+        "5cc2e0fc-75ad-47b0-8fd9-18751fabbf2c@6c48a": [
+            "illustrations/sea-reefs/texture",
+            "cc.Texture2D",
+            1
+        ],
+        "5cc2e0fc-75ad-47b0-8fd9-18751fabbf2c@f9941": [
+            "illustrations/sea-reefs/spriteFrame",
+            "cc.SpriteFrame",
+            1
+        ],
+        "3480879f-c940-4ccf-9d27-0a81930b91f0": [
+            "illustrations/shiliu-walk",
+            "cc.ImageAsset",
+            1
+        ],
+        "3480879f-c940-4ccf-9d27-0a81930b91f0@6c48a": [
+            "illustrations/shiliu-walk/texture",
+            "cc.Texture2D",
+            1
+        ],
+        "3480879f-c940-4ccf-9d27-0a81930b91f0@f9941": [
+            "illustrations/shiliu-walk/spriteFrame",
+            "cc.SpriteFrame",
+            1
+        ],
+        "c0d8afe3-87ce-4fd1-936c-b73534744d37": [
+            "illustrations/surfaces",
+            "cc.ImageAsset",
+            1
+        ],
+        "c0d8afe3-87ce-4fd1-936c-b73534744d37@6c48a": [
+            "illustrations/surfaces/texture",
+            "cc.Texture2D",
+            1
+        ],
+        "c0d8afe3-87ce-4fd1-936c-b73534744d37@f9941": [
+            "illustrations/surfaces/spriteFrame",
+            "cc.SpriteFrame",
+            1
+        ],
+        "fb9151ca-767b-4432-a546-e62a1802a2f4": [
+            "illustrations/tomb-actors",
+            "cc.ImageAsset",
+            1
+        ],
+        "fb9151ca-767b-4432-a546-e62a1802a2f4@6c48a": [
+            "illustrations/tomb-actors/texture",
+            "cc.Texture2D",
+            1
+        ],
+        "fb9151ca-767b-4432-a546-e62a1802a2f4@f9941": [
+            "illustrations/tomb-actors/spriteFrame",
+            "cc.SpriteFrame",
+            1
+        ],
+        "bd77cc89-7b45-4369-99a2-138df9a04a54": [
+            "illustrations/tomb-props",
+            "cc.ImageAsset",
+            1
+        ],
+        "bd77cc89-7b45-4369-99a2-138df9a04a54@6c48a": [
+            "illustrations/tomb-props/texture",
+            "cc.Texture2D",
+            1
+        ],
+        "bd77cc89-7b45-4369-99a2-138df9a04a54@f9941": [
+            "illustrations/tomb-props/spriteFrame",
+            "cc.SpriteFrame",
+            1
+        ],
+        "9fbfd413-cfef-4cbb-9a20-0cd9c29b2e35": [
+            "illustrations/town-siege",
+            "cc.ImageAsset",
+            1
+        ],
+        "9fbfd413-cfef-4cbb-9a20-0cd9c29b2e35@6c48a": [
+            "illustrations/town-siege/texture",
+            "cc.Texture2D",
+            1
+        ],
+        "9fbfd413-cfef-4cbb-9a20-0cd9c29b2e35@f9941": [
+            "illustrations/town-siege/spriteFrame",
+            "cc.SpriteFrame",
+            1
+        ],
+        "277915d4-3d81-4103-b429-95b348b0fcdd": [
+            "illustrations/village-family-painted",
+            "cc.ImageAsset",
+            1
+        ],
+        "277915d4-3d81-4103-b429-95b348b0fcdd@6c48a": [
+            "illustrations/village-family-painted/texture",
+            "cc.Texture2D",
+            1
+        ],
+        "277915d4-3d81-4103-b429-95b348b0fcdd@f9941": [
+            "illustrations/village-family-painted/spriteFrame",
+            "cc.SpriteFrame",
+            1
+        ],
+        "a0d2efe6-8973-4021-a831-3fb232d7cfd9": [
+            "illustrations/village-leads-painted",
+            "cc.ImageAsset",
+            1
+        ],
+        "a0d2efe6-8973-4021-a831-3fb232d7cfd9@6c48a": [
+            "illustrations/village-leads-painted/texture",
+            "cc.Texture2D",
+            1
+        ],
+        "a0d2efe6-8973-4021-a831-3fb232d7cfd9@f9941": [
+            "illustrations/village-leads-painted/spriteFrame",
+            "cc.SpriteFrame",
+            1
+        ],
+        "f35d1d2a-3867-47a1-8124-29ef61c3dfa5": [
+            "illustrations/villagers-walk",
+            "cc.ImageAsset",
+            1
+        ],
+        "f35d1d2a-3867-47a1-8124-29ef61c3dfa5@6c48a": [
+            "illustrations/villagers-walk/texture",
+            "cc.Texture2D",
+            1
+        ],
+        "f35d1d2a-3867-47a1-8124-29ef61c3dfa5@f9941": [
+            "illustrations/villagers-walk/spriteFrame",
+            "cc.SpriteFrame",
+            1
+        ],
+        "2b9e4374-4d4c-41de-b302-eb3b69a1a254": [
+            "illustrations/voyage-monsters-painted",
+            "cc.ImageAsset",
+            1
+        ],
+        "2b9e4374-4d4c-41de-b302-eb3b69a1a254@6c48a": [
+            "illustrations/voyage-monsters-painted/texture",
+            "cc.Texture2D",
+            1
+        ],
+        "2b9e4374-4d4c-41de-b302-eb3b69a1a254@f9941": [
+            "illustrations/voyage-monsters-painted/spriteFrame",
+            "cc.SpriteFrame",
+            1
+        ],
+        "e5adfc12-3d3e-4af3-8efe-2914da1ebe7a": [
+            "illustrations/voyage-scenery",
+            "cc.ImageAsset",
+            1
+        ],
+        "e5adfc12-3d3e-4af3-8efe-2914da1ebe7a@6c48a": [
+            "illustrations/voyage-scenery/texture",
+            "cc.Texture2D",
+            1
+        ],
+        "e5adfc12-3d3e-4af3-8efe-2914da1ebe7a@f9941": [
+            "illustrations/voyage-scenery/spriteFrame",
+            "cc.SpriteFrame",
+            1
+        ],
+        "1ee119ae-e69f-4753-8ceb-55d3492c3071": [
+            "illustrations/walkers",
+            "cc.ImageAsset",
+            1
+        ],
+        "1ee119ae-e69f-4753-8ceb-55d3492c3071@6c48a": [
+            "illustrations/walkers/texture",
+            "cc.Texture2D",
+            1
+        ],
+        "1ee119ae-e69f-4753-8ceb-55d3492c3071@f9941": [
+            "illustrations/walkers/spriteFrame",
+            "cc.SpriteFrame",
+            1
+        ],
+        "0789f812-5a15-4ffb-a26a-abcd879959a4": [
+            "illustrations/workshop-door",
+            "cc.ImageAsset",
+            1
+        ],
+        "0789f812-5a15-4ffb-a26a-abcd879959a4@6c48a": [
+            "illustrations/workshop-door/texture",
+            "cc.Texture2D",
+            1
+        ],
+        "0789f812-5a15-4ffb-a26a-abcd879959a4@f9941": [
+            "illustrations/workshop-door/spriteFrame",
+            "cc.SpriteFrame",
+            1
+        ],
+        "f2d24324-e9f6-47e2-b86d-edbb64998387": [
+            "illustrations/xiaoman-walk",
+            "cc.ImageAsset",
+            1
+        ],
+        "f2d24324-e9f6-47e2-b86d-edbb64998387@6c48a": [
+            "illustrations/xiaoman-walk/texture",
+            "cc.Texture2D",
+            1
+        ],
+        "f2d24324-e9f6-47e2-b86d-edbb64998387@f9941": [
+            "illustrations/xiaoman-walk/spriteFrame",
+            "cc.SpriteFrame",
+            1
+        ]
+    },
+    "scenes": {},
+    "packs": {
+        "07d867c78": [
+            "1ee119ae-e69f-4753-8ceb-55d3492c3071@6c48a",
+            "2b9e4374-4d4c-41de-b302-eb3b69a1a254@6c48a",
+            "2e5531d0-39b9-4834-b675-ed3e6ea48997@6c48a",
+            "5cc2e0fc-75ad-47b0-8fd9-18751fabbf2c@6c48a",
+            "6dee14ae-a1ff-4528-914f-882fcbe408b6@6c48a",
+            "9fbfd413-cfef-4cbb-9a20-0cd9c29b2e35@6c48a",
+            "65bd1009-d8e1-467f-8386-e51d593525c7@6c48a",
+            "77a6f54c-58ec-4632-be00-88ae649c15a3@6c48a",
+            "91c8ecf0-90ce-4a19-9bed-d6b71bfc5e60@6c48a",
+            "268bcbb4-ea87-4841-94dd-cea79bf1f521@6c48a",
+            "495e62de-ccc8-42b6-ad0c-069206fb6020@6c48a",
+            "0789f812-5a15-4ffb-a26a-abcd879959a4@6c48a",
+            "995b50da-6829-4562-a515-d91fd7ddb385@6c48a",
+            "4250d324-6533-45fe-9c9f-b80eb03e1f66@6c48a",
+            "20046d52-32a5-43c8-bcc0-994afc403217@6c48a",
+            "72849e7f-c16c-4bae-bf19-30465bde9636@6c48a",
+            "277915d4-3d81-4103-b429-95b348b0fcdd@6c48a",
+            "3480879f-c940-4ccf-9d27-0a81930b91f0@6c48a",
+            "a0d2efe6-8973-4021-a831-3fb232d7cfd9@6c48a",
+            "ad2e0160-d26a-4d2d-ada3-882a0789b8d6@6c48a",
+            "bd77cc89-7b45-4369-99a2-138df9a04a54@6c48a",
+            "c0d8afe3-87ce-4fd1-936c-b73534744d37@6c48a",
+            "d293084b-54c6-483a-b185-4c3a10b2d0c6@6c48a",
+            "e1c50a6d-9d69-4a0f-90c9-b77ab4315205@6c48a",
+            "e5adfc12-3d3e-4af3-8efe-2914da1ebe7a@6c48a",
+            "f2d24324-e9f6-47e2-b86d-edbb64998387@6c48a",
+            "f35d1d2a-3867-47a1-8124-29ef61c3dfa5@6c48a",
+            "fb9151ca-767b-4432-a546-e62a1802a2f4@6c48a",
+            "fbe6be63-bb79-4975-9e68-2253595fae33@6c48a"
+        ]
+    },
+    "versions": {
+        "import": [],
+        "native": []
+    },
+    "redirect": [],
+    "debug": true,
+    "extensionMap": {},
+    "hasPreloadScript": true,
+    "dependencyRelationships": {}
+}
